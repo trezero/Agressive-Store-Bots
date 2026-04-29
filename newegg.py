@@ -26,17 +26,17 @@ from webdriver_manager.firefox import GeckoDriverManager
 # -----------------------------------------------Steps To Complete------------------------------------------------------
 
 # 1. Product URL
-url = 'https://www.newegg.com/amd-ryzen-7-5800x/p/N82E16819113665?Item=N82E16819113665'
+url = 'https://www.newegg.com/gigabyte-gv-n5090aorusm-ice-32gd-nvidia-geforce-rtx-5090-32gb-gddr7/p/N82E16814932765'
 
-price_limit = 800
-test_mode = True  # Set test_mode to True when testing bot checkout process, and set it to False when your done testing.
+price_limit = 3000
+test_mode = False  # Set test_mode to True when testing bot checkout process, and set it to False when your done testing.
 headless_mode = False  # Set False for testing. If True, it will hide Firefox in background for faster checkout speed.
 webpage_refresh_timer = 5  # Default 5 seconds. If you go under 5 seconds you could possibly trigger bot detection.
 
 # 2. Newegg credentials
-username = 'your-email'
-password = 'your-password'
-cvv = 'your-CVV-number on credit card'
+username = 'trezero@gmail.com'
+password = 'tdc@erz1MHU!hbf@apm'
+cvv = '1306'
 
 
 # 3. Firefox Profile
@@ -44,7 +44,7 @@ def create_driver():
     """Creating firefox driver to control webpage. Please add your firefox profile down below."""
     options = Options()
     options.headless = headless_mode
-    profile = webdriver.FirefoxProfile(r'C:\Users\Trebor\AppData\Roaming\Mozilla\Firefox\Profiles\t6inpqro.Robert-1613116705360')
+    profile = webdriver.FirefoxProfile(r'C:\Users\winadmin\AppData\Roaming\Mozilla\Firefox\Profiles\g4lg4j0c.default-release')
     driver = webdriver.Firefox(profile, options=options, executable_path=GeckoDriverManager().install())
     return driver
 
